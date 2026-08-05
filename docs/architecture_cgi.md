@@ -156,6 +156,7 @@ classDiagram
 
 All parsing errors throw `ConfigParser::ConfigException` with a descriptive message. The exception is caught in `main()` and results in a clean exit with an error message — the server never starts with an invalid configuration.
 
+
 ---
 
 ## 3. CGI Process Lifecycle
